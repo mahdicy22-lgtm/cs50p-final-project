@@ -1,5 +1,3 @@
-# Personal Expense & Budget Tracker
-#### Video Demo: <URL HERE>
 #### Description:
 
 **Personal Expense & Budget Tracker** is a zero-dependency Python command-line application for recording daily income and expenses in a portable CSV ledger, browsing filtered transaction tables, generating monthly or all-time financial summaries, checking spending against budget thresholds, and forecasting month-end spending pace.
